@@ -58,3 +58,23 @@ C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBa
 C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.pdb
 C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.genruntimeconfig.cache
 C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\ref\TrainingManagement.Infrastructure.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Infrastructure.deps.json
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Infrastructure.runtimeconfig.json
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Infrastructure.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Infrastructure.pdb
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Application.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Domain.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Application.pdb
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\bin\Debug\net8.0\TrainingManagement.Domain.pdb
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.sourcelink.json
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\Training.73C3EFEA.Up2Date
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\refint\TrainingManagement.Infrastructure.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.pdb
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\TrainingManagement.Infrastructure.genruntimeconfig.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Infrastructure\obj\Debug\net8.0\ref\TrainingManagement.Infrastructure.dll

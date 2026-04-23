@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj": {}
+    "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj": {
+    "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj",
         "projectName": "TrainingManagement.Domain",
-        "projectPath": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj",
-        "packagesPath": "C:\\Users\\S Gangothri\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\obj\\",
+        "projectPath": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj",
+        "packagesPath": "C:\\Users\\pushp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\S Gangothri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\pushp\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"

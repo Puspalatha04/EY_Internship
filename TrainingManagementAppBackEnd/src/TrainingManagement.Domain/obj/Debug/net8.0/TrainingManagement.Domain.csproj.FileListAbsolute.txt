@@ -37,3 +37,16 @@ C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBa
 C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\refint\TrainingManagement.Domain.dll
 C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.pdb
 C:\Users\S Gangothri\OneDrive\Desktop\TrainingManagement\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\ref\TrainingManagement.Domain.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\bin\Debug\net8.0\TrainingManagement.Domain.deps.json
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\bin\Debug\net8.0\TrainingManagement.Domain.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\bin\Debug\net8.0\TrainingManagement.Domain.pdb
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.csproj.AssemblyReference.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.AssemblyInfo.cs
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.sourcelink.json
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\refint\TrainingManagement.Domain.dll
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\TrainingManagement.Domain.pdb
+C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.Domain\obj\Debug\net8.0\ref\TrainingManagement.Domain.dll

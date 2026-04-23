@@ -1,0 +1,237 @@
+2026-04-23 11:00:04.688 +05:30 [INF] Applying migrations...
+2026-04-23 11:00:06.150 +05:30 [INF] Executed DbCommand (45ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-23 11:00:06.258 +05:30 [INF] Executed DbCommand (49ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-23 11:00:06.271 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-23 11:00:06.281 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-23 11:00:06.373 +05:30 [INF] Executed DbCommand (62ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-23 11:00:06.413 +05:30 [INF] Applying migration '20260216162809_InitialCreate'.
+2026-04-23 11:00:06.553 +05:30 [ERR] Failed executing DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Trainings] (
+    [Id] int NOT NULL IDENTITY,
+    [TrainingName] nvarchar(100) NOT NULL,
+    [TrainingUrl] nvarchar(500) NOT NULL,
+    [Mode] int NOT NULL,
+    [Platform] nvarchar(50) NOT NULL,
+    [ExpectedStartDate] datetime2 NOT NULL,
+    [ExpectedEndDate] datetime2 NOT NULL,
+    [IsActive] bit NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [UpdatedAt] datetime2 NULL,
+    CONSTRAINT [PK_Trainings] PRIMARY KEY ([Id])
+);
+2026-04-23 11:00:06.564 +05:30 [ERR] An error occurred while migrating or seeding the database
+Microsoft.Data.SqlClient.SqlException (0x80131904): There is already an object named 'Trainings' in the database.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__208_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.API\Program.cs:line 136
+ClientConnectionId:b8260f1a-f374-481d-bd92-f7112ed56366
+Error Number:2714,State:6,Class:16
+2026-04-23 11:00:06.619 +05:30 [INF] User profile is available. Using 'C:\Users\pushp\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-23 11:00:06.738 +05:30 [INF] Now listening on: http://localhost:5147
+2026-04-23 11:00:06.741 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-23 11:00:06.742 +05:30 [INF] Hosting environment: Development
+2026-04-23 11:00:06.744 +05:30 [INF] Content root path: C:\Users\pushp\TrainingManagementApp\TrainingManagementAppBackEnd\src\TrainingManagement.API
+2026-04-23 11:00:40.340 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/ - null null
+2026-04-23 11:00:40.471 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-04-23 11:00:40.559 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/ - 404 0 null 222.5458ms
+2026-04-23 11:00:40.574 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/, Response status code: 404
+2026-04-23 11:00:43.033 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/ - null null
+2026-04-23 11:00:43.712 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/ - 404 0 null 677.859ms
+2026-04-23 11:00:44.253 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/, Response status code: 404
+2026-04-23 11:00:51.433 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/ - null null
+2026-04-23 11:00:51.833 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/ - 404 0 null 399.9081ms
+2026-04-23 11:00:52.193 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/, Response status code: 404
+2026-04-23 11:01:05.071 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger - null null
+2026-04-23 11:01:05.106 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger - 301 0 null 35.1278ms
+2026-04-23 11:01:05.149 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger/index.html - null null
+2026-04-23 11:01:05.340 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger/index.html - 200 null text/html;charset=utf-8 190.8618ms
+2026-04-23 11:01:05.408 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger/swagger-ui-bundle.js - null null
+2026-04-23 11:01:05.408 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-23 11:01:05.416 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger/swagger-ui.css - null null
+2026-04-23 11:01:05.826 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-04-23 11:01:05.826 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-04-23 11:01:05.826 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-04-23 11:01:06.012 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger/swagger-ui.css - 200 144929 text/css 596.0303ms
+2026-04-23 11:01:06.022 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 613.6426ms
+2026-04-23 11:01:06.029 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 621.1436ms
+2026-04-23 11:01:06.239 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a063781d_64fb_4b97_a7f6_bc27bbe128bd__0 - null null
+2026-04-23 11:01:06.246 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__e9b6f00d_a1d1_4ad9_b131_6fb1e88b5dd3__1 - null null
+2026-04-23 11:01:06.261 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f833675d_0f4c_4555_a5b6_12200900d3b2__2 - null null
+2026-04-23 11:01:06.272 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a063781d_64fb_4b97_a7f6_bc27bbe128bd__0 - 404 0 null 32.7212ms
+2026-04-23 11:01:06.331 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__e9b6f00d_a1d1_4ad9_b131_6fb1e88b5dd3__1 - 404 0 null 84.515ms
+2026-04-23 11:01:06.358 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f833675d_0f4c_4555_a5b6_12200900d3b2__2 - 404 0 null 96.241ms
+2026-04-23 11:01:06.378 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:06.408 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:06.429 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:06.838 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__af5c1f01_e293_4fc5_aaee_0bd48290bfd5__3 - null null
+2026-04-23 11:01:06.846 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__241610d8_c321_4447_9c53_2056de4b0fbf__4 - null null
+2026-04-23 11:01:06.855 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__fee11466_a01b_4328_a46d_29ab167a54a5__5 - null null
+2026-04-23 11:01:06.856 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__af5c1f01_e293_4fc5_aaee_0bd48290bfd5__3 - 404 0 null 18.6726ms
+2026-04-23 11:01:06.873 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__241610d8_c321_4447_9c53_2056de4b0fbf__4 - 404 0 null 27.0648ms
+2026-04-23 11:01:06.888 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__fee11466_a01b_4328_a46d_29ab167a54a5__5 - 404 0 null 33.0123ms
+2026-04-23 11:01:06.902 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:06.908 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:06.924 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:07.722 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__25f3fd4b_7593_4523_9f02_f171fab6d6eb__0 - null null
+2026-04-23 11:01:07.730 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__25f3fd4b_7593_4523_9f02_f171fab6d6eb__0 - 404 0 null 7.4587ms
+2026-04-23 11:01:07.731 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__ed3c8c1f_a55c_4e66_a2e6_86bbc6f7d833__1 - null null
+2026-04-23 11:01:07.750 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:07.759 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__ed3c8c1f_a55c_4e66_a2e6_86bbc6f7d833__1 - 404 0 null 27.934ms
+2026-04-23 11:01:07.773 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__c92a1e3e_1124_462e_a86c_697c1c3d23d0__2 - null null
+2026-04-23 11:01:07.796 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:07.805 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__c92a1e3e_1124_462e_a86c_697c1c3d23d0__2 - 404 0 null 30.9843ms
+2026-04-23 11:01:07.829 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:07.981 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__1fae925d_05a8_4360_a125_10606952de48__0 - null null
+2026-04-23 11:01:07.994 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__27bfa061_ecce_4c62_bc6d_04db02854a36__1 - null null
+2026-04-23 11:01:08.000 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__70485517_7852_4aa2_a23b_02d31cb9492a__2 - null null
+2026-04-23 11:01:08.008 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__1fae925d_05a8_4360_a125_10606952de48__0 - 404 0 null 26.3136ms
+2026-04-23 11:01:08.021 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__27bfa061_ecce_4c62_bc6d_04db02854a36__1 - 404 0 null 26.9996ms
+2026-04-23 11:01:08.035 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__70485517_7852_4aa2_a23b_02d31cb9492a__2 - 404 0 null 34.7525ms
+2026-04-23 11:01:08.045 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.055 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.066 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.258 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__984673ec_59a5_401e_b321_d9d1b73254ed__0 - null null
+2026-04-23 11:01:08.274 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__984673ec_59a5_401e_b321_d9d1b73254ed__0 - 404 0 null 16.2201ms
+2026-04-23 11:01:08.276 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f269b6ef_2012_4069_8604_50c29f4580cc__1 - null null
+2026-04-23 11:01:08.295 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.311 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__f269b6ef_2012_4069_8604_50c29f4580cc__1 - 404 0 null 35.3833ms
+2026-04-23 11:01:08.329 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8c5e1e79_f6dc_471b_982f_cf27926c2cea__2 - null null
+2026-04-23 11:01:08.347 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.361 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8c5e1e79_f6dc_471b_982f_cf27926c2cea__2 - 404 0 null 32.6645ms
+2026-04-23 11:01:08.380 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.589 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a2b4e717_0465_4727_9822_0a8e34756ccc__0 - null null
+2026-04-23 11:01:08.595 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__0280aea0_4423_4236_9626_7e023c7f8c28__1 - null null
+2026-04-23 11:01:08.597 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a2b4e717_0465_4727_9822_0a8e34756ccc__0 - 404 0 null 7.5293ms
+2026-04-23 11:01:08.604 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__0280aea0_4423_4236_9626_7e023c7f8c28__1 - 404 0 null 9.2271ms
+2026-04-23 11:01:08.612 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.620 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.630 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__32450991_0842_49a8_97ee_a026ea1f149a__2 - null null
+2026-04-23 11:01:08.639 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__32450991_0842_49a8_97ee_a026ea1f149a__2 - 404 0 null 9.1365ms
+2026-04-23 11:01:08.647 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.876 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9373527b_6053_4c80_bedd_f120ac9bc258__0 - null null
+2026-04-23 11:01:08.881 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9373527b_6053_4c80_bedd_f120ac9bc258__0 - 404 0 null 5.2751ms
+2026-04-23 11:01:08.884 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__28ac4ae4_3842_46a8_a263_5b4c37b852af__1 - null null
+2026-04-23 11:01:08.893 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.898 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__28ac4ae4_3842_46a8_a263_5b4c37b852af__1 - 404 0 null 13.5123ms
+2026-04-23 11:01:08.912 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:08.919 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7ba780af_bf96_44c0_b595_12d747b51943__2 - null null
+2026-04-23 11:01:08.926 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7ba780af_bf96_44c0_b595_12d747b51943__2 - 404 0 null 7.1694ms
+2026-04-23 11:01:08.935 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:09.217 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__0286d004_c28f_4f14_9464_c50c71ead19c__0 - null null
+2026-04-23 11:01:09.225 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__0286d004_c28f_4f14_9464_c50c71ead19c__0 - 404 0 null 7.8062ms
+2026-04-23 11:01:09.239 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:09.248 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7308d349_1d80_4c32_9ca3_aa4aef0be36b__1 - null null
+2026-04-23 11:01:09.255 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7308d349_1d80_4c32_9ca3_aa4aef0be36b__1 - 404 0 null 6.827ms
+2026-04-23 11:01:09.263 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:09.288 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__653d6366_093a_424e_87ea_4037b18fcb35__2 - null null
+2026-04-23 11:01:09.295 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__653d6366_093a_424e_87ea_4037b18fcb35__2 - 404 0 null 7.2327ms
+2026-04-23 11:01:09.304 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:09.798 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__2fe231c5_9c3f_4b79_a85c_919c16f1c1fb__0 - null null
+2026-04-23 11:01:09.803 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__2fe231c5_9c3f_4b79_a85c_919c16f1c1fb__0 - 404 0 null 5.2838ms
+2026-04-23 11:01:09.803 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d773df82_4c77_4ec6_a00f_f28701f51700__1 - null null
+2026-04-23 11:01:09.804 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8ad9c880_e96b_46de_8737_947e7fa301f7__2 - null null
+2026-04-23 11:01:09.806 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:09.808 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d773df82_4c77_4ec6_a00f_f28701f51700__1 - 404 0 null 4.7162ms
+2026-04-23 11:01:09.811 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__8ad9c880_e96b_46de_8737_947e7fa301f7__2 - 404 0 null 7.3954ms
+2026-04-23 11:01:09.827 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:09.839 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.083 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__810bfb5e_a6a1_4d40_853e_2db8b857a195__0 - null null
+2026-04-23 11:01:10.086 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__810bfb5e_a6a1_4d40_853e_2db8b857a195__0 - 404 0 null 2.9608ms
+2026-04-23 11:01:10.099 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.107 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__dcfee457_74fb_4f0b_aa0f_dfd98d3927fc__1 - null null
+2026-04-23 11:01:10.114 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__dcfee457_74fb_4f0b_aa0f_dfd98d3927fc__1 - 404 0 null 6.3554ms
+2026-04-23 11:01:10.120 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a2b03fb1_1401_4574_85f3_2fc7adb77487__2 - null null
+2026-04-23 11:01:10.123 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.128 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a2b03fb1_1401_4574_85f3_2fc7adb77487__2 - 404 0 null 8.8355ms
+2026-04-23 11:01:10.139 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.454 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__712787bf_01e0_4d08_a3b5_828fef1a9583__0 - null null
+2026-04-23 11:01:10.461 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__712787bf_01e0_4d08_a3b5_828fef1a9583__0 - 404 0 null 6.9559ms
+2026-04-23 11:01:10.462 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__be9dba9d_4102_418f_8306_240f6f42490e__1 - null null
+2026-04-23 11:01:10.470 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.474 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__be9dba9d_4102_418f_8306_240f6f42490e__1 - 404 0 null 12.5583ms
+2026-04-23 11:01:10.488 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.492 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__15a42566_3824_458c_b2c1_22cf30706607__2 - null null
+2026-04-23 11:01:10.495 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__15a42566_3824_458c_b2c1_22cf30706607__2 - 404 0 null 3.1245ms
+2026-04-23 11:01:10.502 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.797 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9d1a64cb_d642_4fd0_935c_77a9c00f3275__0 - null null
+2026-04-23 11:01:10.802 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6863186e_d301_4953_8030_27015ead68e0__1 - null null
+2026-04-23 11:01:10.803 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9d1a64cb_d642_4fd0_935c_77a9c00f3275__0 - 404 0 null 5.7992ms
+2026-04-23 11:01:10.817 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.809 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__6863186e_d301_4953_8030_27015ead68e0__1 - 404 0 null 7.638ms
+2026-04-23 11:01:10.827 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:10.831 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__1b3acd6b_4ea8_464b_b5f9_41a06b3fb652__2 - null null
+2026-04-23 11:01:10.835 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__1b3acd6b_4ea8_464b_b5f9_41a06b3fb652__2 - 404 0 null 4.098ms
+2026-04-23 11:01:10.844 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.222 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__11d86df2_2a92_4c71_87f5_3eec83f13e2f__0 - null null
+2026-04-23 11:01:11.226 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7a09fc2b_b660_4e5a_a771_d25dd380e51a__1 - null null
+2026-04-23 11:01:11.226 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5a78d29e_4d1b_4598_8319_ad2120da5c4c__2 - null null
+2026-04-23 11:01:11.239 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__11d86df2_2a92_4c71_87f5_3eec83f13e2f__0 - 404 0 null 17.4082ms
+2026-04-23 11:01:11.254 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7a09fc2b_b660_4e5a_a771_d25dd380e51a__1 - 404 0 null 28.4105ms
+2026-04-23 11:01:11.262 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5a78d29e_4d1b_4598_8319_ad2120da5c4c__2 - 404 0 null 36.2892ms
+2026-04-23 11:01:11.273 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.277 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.282 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.514 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d7da445d_531c_46bd_a070_cf3a2df59b07__0 - null null
+2026-04-23 11:01:11.521 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d7da445d_531c_46bd_a070_cf3a2df59b07__0 - 404 0 null 6.5176ms
+2026-04-23 11:01:11.523 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.537 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__be7ad9d8_3407_4f7a_bef1_2c216b2701b2__1 - null null
+2026-04-23 11:01:11.541 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__be7ad9d8_3407_4f7a_bef1_2c216b2701b2__1 - 404 0 null 4.1131ms
+2026-04-23 11:01:11.546 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__618fa9ba_02c6_4a1b_a2ec_017d8d591738__2 - null null
+2026-04-23 11:01:11.568 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.575 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__618fa9ba_02c6_4a1b_a2ec_017d8d591738__2 - 404 0 null 29.6911ms
+2026-04-23 11:01:11.593 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.910 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__263ac125_0424_4f52_a70b_d7d0f8583702__0 - null null
+2026-04-23 11:01:11.920 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__263ac125_0424_4f52_a70b_d7d0f8583702__0 - 404 0 null 9.8015ms
+2026-04-23 11:01:11.921 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a4d7daa6_70e5_44bc_886b_f91129ffd6e8__1 - null null
+2026-04-23 11:01:11.935 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__a4d7daa6_70e5_44bc_886b_f91129ffd6e8__1 - 404 0 null 13.6074ms
+2026-04-23 11:01:11.949 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.926 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:11.952 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__87086894_c873_4afb_acc4_32fca1d805a7__2 - null null
+2026-04-23 11:01:11.960 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__87086894_c873_4afb_acc4_32fca1d805a7__2 - 404 0 null 7.6836ms
+2026-04-23 11:01:11.967 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:12.272 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__4f09ec15_b343_4024_80a1_8d0ce12e206c__0 - null null
+2026-04-23 11:01:12.280 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__4f09ec15_b343_4024_80a1_8d0ce12e206c__0 - 404 0 null 7.4019ms
+2026-04-23 11:01:12.299 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:12.317 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__2e7cf40e_5f03_44db_9a15_7a0cf649a8cb__1 - null null
+2026-04-23 11:01:12.325 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__2e7cf40e_5f03_44db_9a15_7a0cf649a8cb__1 - 404 0 null 8.297ms
+2026-04-23 11:01:12.339 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:12.350 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__3e250fe5_8e9a_4b92_99a4_25c4d011e354__2 - null null
+2026-04-23 11:01:12.356 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__3e250fe5_8e9a_4b92_99a4_25c4d011e354__2 - 404 0 null 5.8381ms
+2026-04-23 11:01:12.364 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:12.816 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__4fe0ab3b_f84d_484c_8eab_894accd06be7__0 - null null
+2026-04-23 11:01:12.819 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d89669ac_3c5a_4d40_ba49_626c3aec1a2e__1 - null null
+2026-04-23 11:01:12.820 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__4fe0ab3b_f84d_484c_8eab_894accd06be7__0 - 404 0 null 3.9617ms
+2026-04-23 11:01:12.821 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7561f3fd_74ce_4436_9013_7f79b77f1d58__2 - null null
+2026-04-23 11:01:12.826 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__d89669ac_3c5a_4d40_ba49_626c3aec1a2e__1 - 404 0 null 7.0061ms
+2026-04-23 11:01:12.834 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:12.836 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7561f3fd_74ce_4436_9013_7f79b77f1d58__2 - 404 0 null 15.1546ms
+2026-04-23 11:01:12.853 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:01:12.865 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5147/hybridaction/zybTrackerStatisticsAction, Response status code: 404
+2026-04-23 11:03:18.319 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger/v1/swagger.json - null null
+2026-04-23 11:03:18.369 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5147/swagger/favicon-32x32.png - null null
+2026-04-23 11:03:18.386 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-04-23 11:03:18.398 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger/favicon-32x32.png - 200 628 image/png 28.9236ms
+2026-04-23 11:03:18.691 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5147/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 372.2759ms

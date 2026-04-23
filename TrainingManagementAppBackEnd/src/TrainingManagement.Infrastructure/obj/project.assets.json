@@ -4011,19 +4011,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\S Gangothri\\.nuget\\packages\\": {}
+    "C:\\Users\\pushp\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Infrastructure\\TrainingManagement.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Infrastructure\\TrainingManagement.Infrastructure.csproj",
       "projectName": "TrainingManagement.Infrastructure",
-      "projectPath": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Infrastructure\\TrainingManagement.Infrastructure.csproj",
-      "packagesPath": "C:\\Users\\S Gangothri\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Infrastructure\\obj\\",
+      "projectPath": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Infrastructure\\TrainingManagement.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\pushp\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\S Gangothri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\pushp\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -4035,11 +4035,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Application\\TrainingManagement.Application.csproj": {
-              "projectPath": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Application\\TrainingManagement.Application.csproj"
+            "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Application\\TrainingManagement.Application.csproj": {
+              "projectPath": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Application\\TrainingManagement.Application.csproj"
             },
-            "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj": {
-              "projectPath": "C:\\Users\\S Gangothri\\OneDrive\\Desktop\\TrainingManagement\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj"
+            "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj": {
+              "projectPath": "C:\\Users\\pushp\\TrainingManagementApp\\TrainingManagementAppBackEnd\\src\\TrainingManagement.Domain\\TrainingManagement.Domain.csproj"
             }
           }
         }
